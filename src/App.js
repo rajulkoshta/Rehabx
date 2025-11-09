@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Menu, X, Phone, Mail, MapPin, ChevronRight, Heart, Users, Award, Shield, Calendar, Video, Clock, CheckCircle } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Menu, X, Phone, Mail, MapPin, Heart, Users, Award, Shield, Calendar, Video, Clock, CheckCircle } from 'lucide-react';
 
 export default function GanaaWellness() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
